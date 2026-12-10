@@ -1,5 +1,17 @@
 # Contributing
 
+## AI Policy
+
+Contributors may use LLM-based tools, however:
+
+- A human must be in the loop when opening PRs and issues.
+- Bug reports and fixes must be identified and requested by a human.
+- Communication with project maintainers, including PR descriptions and comments, must be written by a human.
+
+I have limited time to review PRs and issues; I prefer to prioritize that time toward the needs of humans using the project, and not burnishing the GitHub resume of an AI tool. Disinterested automation scanning for bugs and filing PRs will be considered spam. If I suspect these rules have been broken, your issue or PR will be closed.
+
+## Quickstart
+
 After cloning the repository, install project dependencies. If you haven't worked with Yarn v2+ before, you will need to enable [Corepack](https://yarnpkg.com/corepack) first.
 
 ```bash
@@ -20,14 +32,14 @@ yarn build
 yarn test
 ```
 
-### Pull requests
+## Pull requests
 
 Before adding new features or packages to the repository, please open an issue on GitHub to discuss
 your proposal. Some features may not fit the current scope of the project, or may be more than I am
 able to maintain long-term. Changes including test coverage are strongly preferred. If you're not
 sure how to fix an issue, contributing a failing unit test for the issue can be very helpful!
 
-### Testing
+## Testing
 
 Unit tests use [`node:test`](https://nodejs.org/api/test.html).
 
@@ -45,7 +57,7 @@ To use a debugger and step through tests using Chrome Developer Tools, add a `de
 node --test --inspect-brk src/path/to/file.test.ts
 ```
 
-### Releasing
+## Releasing
 
 > NOTE: Only the maintainer can create new releases.
 
